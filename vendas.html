@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UseDev • Cursos Premium</title>
+<link rel="stylesheet" href="css/vendas.css">
+</head>
+<body>
+
+<!-- THEME TOGGLE -->
+<button id="themeToggle" class="theme-btn">🌙</button>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__container">
+    <h1 data-anim>Aprenda com os melhores cursos</h1>
+    <p data-anim>Escolha seu curso e comece a evoluir hoje mesmo!</p>
+    <a href="#courses" class="btn-vendas" data-anim>Ver Cursos</a>
+  </div>
+</section>
+
+<!-- CURSOS -->
+<section class="cards-section" id="courses">
+  <h2 class="cards-title" data-anim>Nossos Cursos</h2>
+  <div class="cards-container">
+    <div class="card" data-anim>
+      <h3>Front-end Moderno</h3>
+      <p>Aprenda HTML, CSS, JavaScript e frameworks modernos como React.</p>
+      <button class="btn-primary" data-buy="front-end">Comprar • R$49,90</button>
+    </div>
+    <div class="card" data-anim>
+      <h3>Back-end e APIs</h3>
+      <p>Node.js, Express, bancos de dados e APIs REST para aplicações completas.</p>
+      <button class="btn-primary" data-buy="back-end">Comprar • R$49,90</button>
+    </div>
+    <div class="card" data-anim>
+      <h3>Full-Stack Profissional</h3>
+      <p>Front-end + Back-end para se tornar um desenvolvedor completo.</p>
+      <button class="btn-primary" data-buy="full-stack">Comprar • R$89,90</button>
+    </div>
+    <div class="card" data-anim>
+      <h3>Inteligência Artificial</h3>
+      <p>Machine Learning, Deep Learning e projetos reais de IA.</p>
+      <button class="btn-primary" data-buy="ia">Comprar • R$99,90</button>
+    </div>
+    <div class="card" data-anim>
+      <h3>Mobile (React Native / Flutter)</h3>
+      <p>Desenvolva apps para Android e iOS de forma prática e moderna.</p>
+      <button class="btn-primary" data-buy="mobile">Comprar • R$79,90</button>
+    </div>
+    <div class="card" data-anim>
+      <h3>Python do Zero ao Avançado</h3>
+      <p>Aprenda Python completo, automações, web e análise de dados.</p>
+      <button class="btn-primary" data-buy="python">Comprar • R$59,90</button>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFÍCIOS -->
+<section class="benefits-section" data-anim>
+  <h2>Benefícios de estudar conosco</h2>
+  <div class="benefits-list">
+    <div class="benefit"><span>🎯</span><p>Conteúdo atualizado</p></div>
+    <div class="benefit"><span>💡</span><p>Aprendizado prático</p></div>
+    <div class="benefit"><span>🏆</span><p>Certificado reconhecido</p></div>
+    <div class="benefit"><span>📚</span><p>Acesso vitalício</p></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section" data-anim>
+  <h2>FAQ</h2>
+  <div class="faq-item">
+    <h4>Os cursos possuem certificado?</h4>
+    <p>Sim, todos os cursos oferecem certificado digital de conclusão.</p>
+  </div>
+  <div class="faq-item">
+    <h4>Posso parcelar o pagamento?</h4>
+    <p>Sim, aceitamos parcelamento em até 12x no cartão de crédito.</p>
+  </div>
+  <div class="faq-item">
+    <h4>Os cursos são online?</h4>
+    <p>100% online, podendo estudar de qualquer lugar e horário.</p>
+  </div>
+</section>
+
+<!-- MODAL -->
+<div class="modal hidden" id="checkoutModal" aria-hidden="true">
+  <div class="modal-panel">
+    <button class="modal-close">✖</button>
+    <h3 id="modalTitle"></h3>
+    <p id="modalSubtitle"></p>
+    <p><strong>Curso:</strong> <span id="modalCourse"></span></p>
+    <p><strong>Preço:</strong> <span id="modalPrice"></span></p>
+    <form id="checkoutForm">
+      <input type="text" id="buyerName" placeholder="Seu nome" required>
+      <input type="email" id="buyerEmail" placeholder="Seu e-mail" required>
+      <button type="submit" class="btn-primary">Finalizar Compra</button>
+      <div id="checkoutSuccess">Pagamento simulado com sucesso!</div>
+    </form>
+  </div>
+</div>
+
+<script src="js/vendas.js"></script>
+</body>
+</html>

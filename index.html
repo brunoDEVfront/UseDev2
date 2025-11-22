@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UseDev</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/IA.js"></script>
+</head>
+
+<body>
+
+    <!-- HEADER --> 
+    <header class="cabecalho">
+        <div class="cabecalho__container">
+
+            <!-- LOGO -->
+            <div class="cabecalho__logo">
+                <img src="assets/logo3.png" alt="Logo UseDev">
+            </div>
+
+            <!-- MENU DESKTOP -->
+            <nav class="cabecalho__menu">
+                <a href="#">Início</a>
+                <a href="#">Cursos</a>
+                <a href="#">Tutoriais</a>
+                <a href="#">Contato</a>
+            </nav>
+
+            <!-- BUSCA -->
+            <div class="cabecalho__busca">
+                <input type="text" placeholder="Pesquisar...">
+            </div>
+
+            <!-- BOTÃO SUPORTE -->
+            <button id="suporte-button">Suporte</button>
+
+            <!-- MENU MOBILE -->
+            <div class="menu-mobile-btn" id="menuBtn">
+                <span></span><span></span><span></span>
+            </div>
+
+        </div>
+
+        <nav class="menu-mobile" id="menuMobile">
+            <a href="#">Início</a>
+            <a href="#">Cursos</a>
+            <a href="#">Tutoriais</a>
+            <a href="#">Contato</a>
+        </nav>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <!-- VIDEO DE FUNDO -->
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="assets/video/hero-video.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero__container">
+
+            <!-- TITULO E SUB -->
+            <div class="hero-top" data-anim="fade">
+                <h1>Seu próximo passo na programação começa aqui</h1>
+                <p>A DevGuide IA cria seu plano de estudos ideal em segundos.</p>
+            </div>
+
+            <!-- BOTÃO PARA ABRIR A IA -->
+            <button class="open-ai-btn" id="openAI">Abrir DevGuide IA</button>
+
+            <a href="vendas.html" class="btn-vendas">Conheça a Plataforma Premium →</a>
+
+
+            <!-- IA FECHADA POR PADRÃO -->
+            <div class="ai-box hidden" id="aiBox">
+
+                <!-- HEADER DA IA -->
+                <div class="ai-header">
+                    <h3>DevGuide IA</h3>
+                    <div class="ai-header-buttons">
+                        <button id="restartChat">Recomeçar</button>
+                        <button id="closeAI">Encerrar</button>
+                    </div>
+                </div>
+
+                <!-- ÁREA DE MENSAGENS -->
+                <div class="ai-messages" id="aiMessages"></div>
+
+                <!-- SUGESTÕES (CHIPS) -->
+                <div class="ai-suggestions" id="aiSuggestions">
+                    <span data-suggest="front-end">Front-end</span>
+                    <span data-suggest="back-end">Back-end</span>
+                    <span data-suggest="mobile">Mobile</span>
+                    <span data-suggest="full-stack">Full-Stack</span>
+                    <span data-suggest="ia">Inteligência Artificial</span>
+                </div>
+
+                <!-- INPUT -->
+                <div class="ai-chat-input">
+                    <input id="aiInput" type="text" placeholder="Descreva o que deseja aprender..." />
+                    <button id="sendAI">Enviar</button>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- CARDS SECTION -->
+    <section class="cards-section">
+
+        <h2 class="cards-title">Por que estudar na <span class="accent">UseDev?</span></h2>
+
+        <div class="cards-container">
+
+            <div class="card" data-anim="up">
+                <div class="card-top">
+                    <div class="card-icon">⚡</div>
+                    <span class="card-badge">Recomendado</span>
+                </div>
+                <h3>Aprendizado Acelerado</h3>
+                <p>Conteúdos diretos ao ponto, estruturados para evoluir do básico ao avançado rapidamente.</p>
+                <a href="#" class="card-link">Saiba mais →</a>
+            </div>
+
+            <div class="card" data-anim="up">
+                <div class="card-top">
+                    <div class="card-icon">🎯</div>
+                    <span class="card-badge">Novo</span>
+                </div>
+                <h3>Planos Personalizados</h3>
+                <p>A DevGuide IA cria um roteiro exclusivo adaptado ao seu nível e seu objetivo profissional.</p>
+                <a href="#" class="card-link">Começar agora →</a>
+            </div>
+
+            <div class="card" data-anim="up">
+                <div class="card-top">
+                    <div class="card-icon">🧠</div>
+                    <span class="card-badge">IA</span>
+                </div>
+                <h3>Conteúdo Inteligente</h3>
+                <p>Recomendações automáticas, atualizações constantes e caminhos ideais feitos sob medida.</p>
+                <a href="#" class="card-link">Ver detalhes →</a>
+            </div>
+
+        </div>
+        
+
+    </section>
+
+
+    <!-- SEÇÃO EXTRA PARA FECHAR COM CHAVE DE OURO -->
+    <section class="finish-section" data-anim="fade">
+        <h2>Pronto para começar sua jornada?</h2>
+        <p>UseDev + DevGuide IA é tudo o que você precisa para dominar programação de verdade.</p>
+        <a href="cadastro.html" class="btn-final">Começar Agora</a>
+
+
+    </section>
+
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-col">
+                <h3>UseDev</h3>
+                <p>Transformando iniciantes em profissionais prontos para o mercado.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Navegação</h4>
+                <a href="#">Início</a>
+                <a href="#">Cursos</a>
+                <a href="#">Tutoriais</a>
+                <a href="#">Contato</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Suporte</h4>
+                <a href="#">FAQ</a>
+                <a href="#">Termos</a>
+                <a href="#">Privacidade</a>
+                <a href="#">Ajuda</a>
+            </div>
+
+        </div>
+
+        <p class="footer-copy">© 2025 UseDev – Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+
+</html>
